@@ -1,4 +1,4 @@
-# Quantura™ v2.5.0 — Autonomous AI & Quantitative Crypto Trading Terminal
+# Quantura™ v3.0.0 — Autonomous AI & Quantitative Crypto Trading Terminal
 
 [![Version](https://img.shields.io/badge/Version-2.5.0-cyan?style=for-the-badge)](package.json)
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B%20%2F%2022%20LTS-emerald?style=for-the-badge)](https://nodejs.org)
